@@ -8,6 +8,10 @@ The pipeline ingests SEC data, cleans and standardizes company descriptions, gen
 
 The project includes a Streamlit-based application that allows users to explore the embedding space interactively. Users can search for a company, visualize its position in the 2D embedding space, and examine its most similar peers based on cosine similarity.
 
+Figure: Visualization from the bachelor’s thesis showing companies as points in a two-dimensional embedding space. The original Sentence-BERT embeddings are reduced to two dimensions using t-SNE, while colors indicate the companies’ sectors based on their 2-digit SIC (Standard Industrial Classification) codes.
+
+<img width="451" height="301" alt="Picture1" src="https://github.com/user-attachments/assets/6d0946b0-ec6d-439a-8e3b-740a421283e2" />
+
 ## Project Structure
 
 - src/
